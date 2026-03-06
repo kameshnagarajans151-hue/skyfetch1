@@ -84,3 +84,42 @@ h1 {
     width: 100px;
     height: 100px;
 }
+
+/* Style for the search section */
+.search-section {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 15px; /* space between input and button */
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+/* Style for the city input */
+#city-input {
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: 2px solid #ddd;
+  flex: 1; /* take available space */
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+#city-input:focus {
+  border-color: #4a90e2; /* highlight color on focus */
+  outline: none;
+}
+
+/* Style for the search button */
+#search-btn {
+  padding: 12px 30px;
+  background: linear-gradient(135deg, #4a90e2, #357ab7);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+#search-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
